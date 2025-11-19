@@ -1,11 +1,5 @@
-export interface Producto {
-    id: number;
-    nombre: string;
-    categoria: string;
-    stock: number;
-  }
-  
-  export const productos: Producto[] = [
+  import { productos } from "../domain/entities/producto";
+  export const producto = [
     { id: 1, nombre: "Teclado", categoria: "Periféricos", stock: 10 },
     { id: 2, nombre: "Monitor", categoria: "Pantallas", stock: 5 },
     { id: 3, nombre: "Ratón", categoria: "Periféricos", stock: 20 },
